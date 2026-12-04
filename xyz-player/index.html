@@ -372,7 +372,7 @@ return {open:build,art2:art2};
 
 (function(){
 "use strict";
-var LANG=(function(){var s=null;try{s=localStorage.getItem("xyz_lang")}catch(e){}return s==="tr"||s==="en"?s:((navigator.language||"en")+"").toLowerCase().indexOf("tr")===0?"tr":"en"})();
+var LANG=((navigator.language||"en")+"").toLowerCase().indexOf("tr")===0?"tr":"en";
 function T(tr,en){return LANG==="tr"?tr:en}
 document.documentElement.lang=LANG;
 document.title=T("XYZ Player - Kendi listelerin için oynatıcı","XYZ Player - A player for your own lists");
